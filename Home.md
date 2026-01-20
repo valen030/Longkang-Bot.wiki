@@ -12,7 +12,10 @@ This wiki provides detailed setup instructions and documentation for the LKG Dis
 
 1. Download the application at [Release](https://github.com/valen030/Longkang-Bot/releases), select according to your OS.
 2. After download and extract the file, you will see a `LKGBotConfiguration.exe`.
-3. Start it up and follow its steps.
+3. Run it and let it download the JAVA and .NET10
+4. Copy the code show and follow the link to your browser then use your sub account for verify.
+5. [Creating a Discord Bot](#creating-a-discord-bot) if needed, copy paste both token and application ID then save it.
+6. Start the bot and click the link to invite your bot to your own server.
 
 The configuration tool can:
 - Auto install necessary JAVA and .NET
