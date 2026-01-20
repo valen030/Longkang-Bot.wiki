@@ -23,7 +23,7 @@ The configuration tool can:
 - Configure all necessary settings automatically
 - Install and start the bot service for you
 
-> **Note**: The only requirement is a Discord Bot Token. See the [Creating a Discord Bot](#creating-a-discord-bot) section below for instructions.
+> **Note**: To get Discord Bot Token. See the [Creating a Discord Bot](#creating-a-discord-bot) section below for instructions.
 
 ---
 
@@ -54,7 +54,7 @@ sudo apt-get update -qq && sudo apt-get install -y openjdk-17-jre && java -versi
 6. Get the **Discord Token** as well as **Application ID**
 7. Paste them into your `appsetting.json`
 8. After that restart the services and enjoy your music bot
-> **Note**: The only requirement is a Discord Bot Token. See the [Creating a Discord Bot](#creating-a-discord-bot) section below for instructions.
+> **Note**: If you can set it up first in windows then copy paste the application.yml and appsetting.json back to linux, your life will be easier :)
 ---
 ## 🤖Creating a Discord Bot
 
